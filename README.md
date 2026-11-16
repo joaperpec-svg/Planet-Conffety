@@ -10,19 +10,19 @@ El objetivo ha sido probar distintas dependencias, incorporar una escena 3D y ap
 
 He instalado la dependencia `react-confetti` y he añadido un componente de confeti a la aplicación.
 
-![Captura React Confetti](/capturas/react-confetty.png)
+![Captura React Confetti](./capturas/react-confetty.png)
 
 ## 2. Canvas Confetti
 
 He instalado `canvas-confetti` y he creado un botón que permite lanzar partículas de confeti al pulsarlo.
 
-![Captura Canvas Confetti](/capturas/canvas-confety.png)
+![Captura Canvas Confetti](./capturas/canvas-confety.png)
 
 ## 3. Escena 3D con Three.js
 
 He incorporado una escena 3D utilizando Three.js y he separado su código en el componente `PlanetScene.jsx`. El modelo y sus animaciones se encuentran en la carpeta `public`.
 
-![Captura escena 3D](/capturas/planet.png)
+![Captura escena 3D](./capturas/planet.png)
 
 ## 4. Gestión de dependencias y Git
 
